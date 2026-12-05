@@ -1,6 +1,6 @@
 # 🎓 DTU University Data Management System
 
-A desktop application built with JavaFX for managing university data including students, professors, courses, and departments. Developed for **DTU (Delta Technological Universty)**.
+A desktop application built with JavaFX for managing university data including students, professors, courses, and departments. Developed for **DTU (Delta Technological University)**.
 
 ---
 
@@ -52,7 +52,7 @@ A desktop application built with JavaFX for managing university data including s
 ## 📁 Project Structure
 
 ```
-Universty Data Management/
+University Data Management/
 ├── src/
 │   └── sample/
 │       ├── Main.java              # Application entry point
@@ -112,7 +112,7 @@ Universty Data Management/
 1. **Clone the repository:**
    ```bash
    git clone <repository-url>
-   cd "Universty Data Management"
+   cd "University Data Management"
    ```
 
 2. **Open in IntelliJ IDEA:**
@@ -283,13 +283,13 @@ dtu
 
 ## 👥 Authors
 
-Developed as a university project for **DTU (Delta Technological Universty)**.
+Developed as a university project for **DTU (Delta Technological University)**.
 
 ---
 
 ## 📄 License
 
-This project is for educational purposes only.
+MIT. See [LICENSE](LICENSE).
 
 ---
 
